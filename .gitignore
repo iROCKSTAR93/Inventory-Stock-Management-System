@@ -1,0 +1,58 @@
+
+# ==============================
+# General
+# ==============================
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# ==============================
+# Angular / Node.js
+# ==============================
+node_modules/
+dist/
+.angular/
+coverage/
+.npm/
+*.tsbuildinfo
+
+# ==============================
+# ASP.NET Core / .NET
+# ==============================
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+*.user
+*.suo
+*.cache
+
+# ==============================
+# Visual Studio
+# ==============================
+.vs/
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+secrets.json
+
+# ==============================
+# Test Results
+# ==============================
+TestResults/
+*.trx
+
+# ==============================
+# Temporary Files
+# ==============================
+*.tmp
+*.bak
